@@ -1,0 +1,19 @@
+.wrapper{
+    display: flex;
+    padding: 60px;
+    gap:80px;
+}
+
+.input {
+    outline: 1px solid black;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.leftSide{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
